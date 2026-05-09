@@ -1,0 +1,71 @@
+<div class="invoice-page" *ngIf="booking">
+  <div class="invoice-card">
+    <div class="top-section">
+      <div>
+        <h1>Invoice</h1>
+        <p>ParcelFlow Delivery Services</p>
+      </div>
+
+      <div class="status">
+        {{ booking.deliveryStatus }}
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="info-grid">
+      <div class="info-block">
+        <h3>Receiver</h3>
+
+        <p>{{ booking.receiverName }}</p>
+        <p>{{ booking.receiverAddress }}</p>
+        <p>{{ booking.receiverMobile }}</p>
+      </div>
+
+      <div class="info-block">
+        <h3>Parcel</h3>
+
+        <p>{{ booking.parcelDescription }}</p>
+        <p>{{ booking.deliveryType }}</p>
+        <p>{{ booking.packingPreference }}</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="summary">
+      <div class="summary-row">
+        <span>Invoice Number</span>
+        <strong>
+          {{ booking.invoiceNumber }}
+        </strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Booking ID</span>
+        <strong> #{{ booking.bookingId }} </strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Pickup Time</span>
+
+        <strong>
+          {{ booking.pickupTime || "Not Updated" }}
+        </strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Drop Time</span>
+
+        <strong>
+          {{ booking.dropTime || "Not Updated" }}
+        </strong>
+      </div>
+
+      <div class="summary-row total">
+        <span>Total Amount</span>
+        <strong> ₹ {{ booking.amount }} </strong>
+      </div>
+    </div>
+  </div>
+</div>

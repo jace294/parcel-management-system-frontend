@@ -1,0 +1,43 @@
+<div class="history-page">
+  <div class="topbar">
+    <button type="button" class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+  <div class="top-section">
+    <h1>Booking History</h1>
+
+    <p>Track and review all your parcel bookings.</p>
+  </div>
+
+  <div class="history-grid">
+    <div class="history-card" *ngFor="let booking of bookings">
+      <div class="card-top">
+        <h2>#{{ booking.bookingId }}</h2>
+
+        <span>
+          {{ booking.deliveryStatus }}
+        </span>
+      </div>
+
+      <div class="card-content">
+        <p>
+          <strong>Receiver:</strong>
+          {{ booking.receiverName }}
+        </p>
+
+        <p>
+          <strong>Type:</strong>
+          {{ booking.deliveryType }}
+        </p>
+
+        <p>
+          <strong>Amount:</strong>
+          ₹ {{ booking.amount }}
+        </p>
+      </div>
+
+      <button type="button" (click)="openInvoice(booking.bookingId)">
+        View Invoice
+      </button>
+    </div>
+  </div>
+</div>

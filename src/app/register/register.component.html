@@ -1,0 +1,29 @@
+<div class="page">
+  <div class="register-card">
+    <h1>ParcelFlow</h1>
+
+    <p class="subtitle">Create your account</p>
+
+    <input
+      type="text"
+      placeholder="Full Name"
+      [(ngModel)]="customer.customerName"
+    />
+
+    <input type="email" placeholder="Email" [(ngModel)]="customer.email" />
+
+    <input type="text" placeholder="Address" [(ngModel)]="customer.address" />
+
+    <input
+      type="text"
+      placeholder="Mobile Number"
+      [(ngModel)]="customer.mobileNumber"
+    />
+
+    <input type="text" placeholder="Username" [(ngModel)]="username" />
+
+    <input type="password" placeholder="Password" [(ngModel)]="password" />
+
+    <button (click)="register()">Create Account</button>
+  </div>
+</div>

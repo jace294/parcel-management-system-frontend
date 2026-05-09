@@ -1,0 +1,55 @@
+<div class="admin-page">
+  <div class="topbar">
+    <button type="button" class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+  <div class="admin-card">
+    <h1>Admin Control Center</h1>
+
+    <p class="subtitle">Manage parcel delivery operations</p>
+
+    <input type="number" placeholder="Booking ID" [(ngModel)]="bookingId" />
+    <button type="button" (click)="searchBooking()">Search Booking</button>
+
+    <select [(ngModel)]="status">
+      <option value="BOOKED">BOOKED</option>
+
+      <option value="PICKED_UP">PICKED UP</option>
+
+      <option value="IN_TRANSIT">IN TRANSIT</option>
+
+      <option value="OUT_FOR_DELIVERY">OUT FOR DELIVERY</option>
+
+      <option value="DELIVERED">DELIVERED</option>
+    </select>
+
+    <button type="button" (click)="updateStatus()">Update Status</button>
+
+    <div class="divider"></div>
+    <div class="booking-info" *ngIf="booking">
+      <p>
+        <strong>Receiver:</strong>
+        {{ booking.receiverName }}
+      </p>
+
+      <p>
+        <strong>Status:</strong>
+        {{ booking.deliveryStatus }}
+      </p>
+
+      <p>
+        <strong>Amount:</strong>
+        ₹ {{ booking.amount }}
+      </p>
+    </div>
+
+    <input type="datetime-local" [(ngModel)]="pickupTime" />
+
+    <input type="datetime-local" [(ngModel)]="dropTime" />
+
+    <button type="button" (click)="updateTimes()">Update Times</button>
+
+    <p class="message">
+      {{ message }}
+    </p>
+  </div>
+</div>

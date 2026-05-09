@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.history-page{
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 50px;
+}
+.topbar{
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.logout-btn{
+    padding: 12px 20px;
+    border: none;
+    border-radius: 14px;
+    background: #0f172a;
+    color: white;
+    transition: 0.3s;
+}
+
+.logout-btn:hover{
+    background: #1e293b;
+    cursor: pointer;
+}
+
+.top-section{
+    
+    margin-bottom: 40px;
+}
+
+.top-section h1{
+    font-size: 52px;
+    color: #0f172a;
+    margin-bottom: 12px;
+    letter-spacing: -2px;
+}
+
+.top-section p{
+    color: #64748b;
+    font-size: 17px;
+}
+
+.history-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+    gap: 28px;
+}
+
+.history-card{
+    background: white;
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.card-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.card-top h2{
+    color: #0f172a;
+}
+
+.card-top span{
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.card-content{
+    margin-bottom: 24px;
+}
+
+.card-content p{
+    margin-bottom: 14px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: #0f172a;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #1e293b;
+    cursor: pointer;
+}

@@ -1,0 +1,30 @@
+<div class="dashboard-page">
+  <div class="hero-section">
+    <div class="topbar">
+      <button type="button" class="logout-btn" (click)="logout()">
+        Logout
+      </button>
+    </div>
+    <h1>ParcelFlow</h1>
+
+    <p>Manage bookings, track deliveries and access invoices seamlessly.</p>
+  </div>
+
+  <div class="action-grid">
+    <div class="action-card">
+      <h2>Create Booking</h2>
+
+      <p>Book and manage parcel deliveries with real-time status tracking.</p>
+
+      <button type="button" (click)="createBooking()">Open</button>
+    </div>
+
+    <div class="action-card">
+      <h2>Booking History</h2>
+
+      <p>Access previous bookings, invoices and delivery statuses.</p>
+
+      <button type="button" (click)="openHistory()">Open</button>
+    </div>
+  </div>
+</div>

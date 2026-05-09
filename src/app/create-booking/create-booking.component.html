@@ -1,0 +1,79 @@
+<div class="booking-page">
+  <div class="topbar">
+    <button type="button" class="logout-btn" (click)="logout()">Logout</button>
+    <div>
+      <h1>ParcelFlow</h1>
+      <p>Smart parcel booking experience</p>
+    </div>
+  </div>
+
+  <div class="booking-card">
+    <div class="section">
+      <h2>Receiver Details</h2>
+
+      <input
+        type="text"
+        placeholder="Receiver Name"
+        [(ngModel)]="booking.receiverName"
+      />
+
+      <input
+        type="text"
+        placeholder="Receiver Address"
+        [(ngModel)]="booking.receiverAddress"
+      />
+
+      <div class="row">
+        <input
+          type="text"
+          placeholder="PIN Code"
+          [(ngModel)]="booking.receiverPin"
+        />
+
+        <input
+          type="text"
+          placeholder="Mobile Number"
+          [(ngModel)]="booking.receiverMobile"
+        />
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Parcel Details</h2>
+
+      <input
+        type="text"
+        placeholder="Parcel Description"
+        [(ngModel)]="booking.parcelDescription"
+      />
+
+      <input
+        type="number"
+        placeholder="Parcel Weight"
+        [(ngModel)]="booking.parcelWeight"
+      />
+
+      <div class="row">
+        <select [(ngModel)]="booking.deliveryType">
+          <option value="STANDARD">STANDARD</option>
+
+          <option value="EXPRESS">EXPRESS</option>
+        </select>
+
+        <select [(ngModel)]="booking.packingPreference">
+          <option value="BOX">BOX</option>
+
+          <option value="BUBBLE_WRAP">BUBBLE WRAP</option>
+
+          <option value="ENVELOPE">ENVELOPE</option>
+
+          <option value="CUSTOM">CUSTOM</option>
+        </select>
+      </div>
+    </div>
+
+    <button type="button" class="create-btn" (click)="createBooking()">
+      Create Booking
+    </button>
+  </div>
+</div>
